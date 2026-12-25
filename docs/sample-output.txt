@@ -1,0 +1,33 @@
+SMART DISCHARGE SUMMARY
+=======================
+
+Patient Details
+Name: Ramesh Kumar
+Age / Gender: 45 years / Male
+Patient ID: P-1024
+Admission Date: 2026-12-20
+Discharge Date: 2026-12-22
+Department: General Medicine
+Treating Doctor: Dr. Sharma
+
+Diagnosis
+- Viral fever
+
+Treatment Given
+- IV fluids
+- Paracetamol for fever
+
+Condition at Discharge
+- Stable, afebrile
+
+Medicines Prescribed
+- Paracetamol 500 mg - twice daily for 3 days
+
+Advice on Discharge
+- Take rest for 2 days
+- Drink plenty of fluids
+
+Follow-up
+- Review after 5 days or earlier if fever returns
+
+Note: This summary was prepared with software assistance and must be reviewed and approved by the treating doctor before it is given to the patient.
