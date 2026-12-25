@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Discharge Summary</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Smart Discharge Summary</h1>
+    <p class="subtitle">Helps doctors prepare a clear patient discharge summary quickly. Enter the details, generate the summary, review it, then print or copy it.</p>
+
+    <form id="summary-form">
+      <div class="grid">
+        <label>Patient name *<input name="patientName" required placeholder="e.g. Ramesh Kumar" /></label>
+        <label>Age<input name="age" placeholder="e.g. 45 years" /></label>
+        <label>Gender<input name="gender" placeholder="Male / Female / Other" /></label>
+        <label>Patient ID<input name="patientId" placeholder="e.g. P-1024" /></label>
+        <label>Admission date<input name="admissionDate" type="date" /></label>
+        <label>Discharge date<input name="dischargeDate" type="date" /></label>
+        <label>Department<input name="department" placeholder="e.g. General Medicine" /></label>
+        <label>Treating doctor<input name="doctorName" placeholder="e.g. Dr. Sharma" /></label>
+      </div>
+
+      <label>Diagnosis * <span>(one per line)</span><textarea name="diagnosis" required rows="3" placeholder="Viral fever"></textarea></label>
+      <label>Treatment given * <span>(one per line)</span><textarea name="treatment" required rows="3" placeholder="IV fluids&#10;Paracetamol for fever"></textarea></label>
+      <label>Condition at discharge<input name="conditionAtDischarge" placeholder="Stable, afebrile" /></label>
+      <label>Medicines prescribed <span>(one per line)</span><textarea name="medicines" rows="3" placeholder="Paracetamol 500 mg - twice daily for 3 days"></textarea></label>
+      <label>Advice on discharge <span>(one per line)</span><textarea name="advice" rows="3" placeholder="Take rest for 2 days&#10;Drink plenty of fluids"></textarea></label>
+      <label>Follow-up<input name="followUp" placeholder="Review after 5 days or earlier if fever returns" /></label>
+
+      <button type="submit">Generate summary</button>
+      <p id="error" class="error"></p>
+    </form>
+
+    <section id="result" hidden>
+      <h2>Generated summary</h2>
+      <pre id="summary-text"></pre>
+      <div class="actions">
+        <button id="copy-btn" type="button">Copy summary</button>
+        <button id="print-btn" type="button">Print</button>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
